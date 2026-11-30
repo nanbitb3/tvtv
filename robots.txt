@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nanbitb3.github.io/tvtv/sitemap.xml
